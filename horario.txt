@@ -1,0 +1,3 @@
+Lunes|07:00|08:00|Matematicas Discretas|C-9
+Lunes|08:00|10:00|Calculo|B-3
+Martes|07:00|09:00|Fundamentos de Programacion|Lab-2
