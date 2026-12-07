@@ -1,4 +1,4 @@
-\# horario-a-ics
+# horario-a-ics
 
 
 
@@ -8,7 +8,7 @@ Google Calendar, Outlook o Apple Calendar.
 
 
 
-\## Qué hace
+## Qué hace
 
 
 
@@ -18,7 +18,7 @@ consola y genera `horario.ics` con un evento semanal por clase.
 
 
 
-\## Qué no hace
+## Qué no hace
 
 
 
@@ -28,7 +28,7 @@ ni el fin del semestre.
 
 
 
-\## Uso
+## Uso
 
 
 
@@ -42,7 +42,7 @@ calendario.
 
 
 
-\## Formato de entrada
+## Formato de entrada
 
 
 
@@ -50,19 +50,19 @@ calendario.
 
 
 
-\## Capturas
+## Capturas
 
 
 
-!\[Consola](docs/consola.png)
+![Consola](docs/consola.png)
 
 
 
-!\[Calendario](docs/calendario.png)
+![Calendario](docs/calendario.png)
 
 
 
-\## Tests
+## Tests
 
 
 
@@ -70,29 +70,29 @@ calendario.
 
 
 
-\## Decisiones
+## Decisiones
 
 
 
-\- `RRULE:FREQ=WEEKLY;COUNT=16` en vez de 16 eventos sueltos: el calendario
+- `RRULE:FREQ=WEEKLY;COUNT=16` en vez de 16 eventos sueltos: el calendario
 
 &#x20; repite la serie y se edita o borra de una vez.
 
-\- `newline=""` y `\\r\\n`: el estándar iCalendar exige CRLF.
+- `newline=""` y `\\r\\n`: el estándar iCalendar exige CRLF.
 
-\- `PRIMER\_LUNES` fijo: las fechas son relativas al inicio del semestre.
-
-
-
-\## Limitaciones
+- `PRIMER\_LUNES` fijo: las fechas son relativas al inicio del semestre.
 
 
 
-\- Sin validación de formato: una línea mal escrita rompe la carga.
+## Limitaciones
 
-\- Sin zonas horarias.
 
-\- Las 16 repeticiones son fijas.
+
+- Sin validación de formato: una línea mal escrita rompe la carga.
+
+- Sin zonas horarias.
+
+- Las 16 repeticiones son fijas.
 
 
 
